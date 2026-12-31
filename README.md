@@ -1,2 +1,31 @@
 # Curso de Python
 Curso ofertado a partir da parceria entre o Centro Estadual de Educação Tecnológica Paula Souza – CEETEPS, por intermédio da Fatec Sorocaba e Fatec Jundiaí e a Huawei do Brasil, com interveniência da Fundação para Desenvolvimento da UNESP – FUNDUNESP.
+
+
+O repositório conta com os três módulos do curso: Básico, Intermediário e Avançado.
+
+O Módulo Básico está organizado em sete capítulos, conforme descritos a seguir:
+Capítulo 1: O Python
+Capítulo 2: Classes e objetos
+Capítulo 3: Comandos de saída e entrada
+Capítulo 4: Comando condicional
+Capítulo 5: Comandos de repetição
+Capítulo 6: Tratamento de exceções
+Capítulo 7: Objetos compostos de Python - Objetos sequenciais
+
+O Módulo Intermediário está organizado em seis capítulos, conforme descritos a seguir:
+Capítulo 8: 
+Capítulo 9: 
+Capítulo 10: 
+Capítulo 11: 
+Capítulo 12: 
+Capítulo 13: 
+
+O Módulo Avançado está organizado em cinco capítulos, conforme descritos a seguir:
+Capítulo 14: 
+Capítulo 15: 
+Capítulo 16: 
+Capítulo 17: 
+Capítulo 18: 
+
+

@@ -4,10 +4,10 @@ Curso ofertado a partir da parceria entre o Centro Estadual de Educação Tecnol
 
 O repositório conta com os três módulos do curso: Básico, Intermediário e Avançado.
 
-## [Módulo Básico](1%Módulo%Básico)
+## [Módulo Básico](1%20Módulo%20Básico)
 Organizado em sete capítulos, conforme descritos a seguir:
 * Capítulo 1: O Python
-* [Capítulo 2: Classes e objetos](1%Módulo%Básico/Capitulo2.ipynb)
+* [Capítulo 2: Classes e objetos](1%20Módulo%20Básico/Capitulo2.ipynb)
 * Capítulo 3: Comandos de saída e entrada
 * Capítulo 4: Comando condicional
 * Capítulo 5: Comandos de repetição
